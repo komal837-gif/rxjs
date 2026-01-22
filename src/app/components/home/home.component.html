@@ -1,0 +1,87 @@
+<div class="row">
+    <div class="col-md-4  mb-4">
+        <h2 class="bg-warning text-center mb-0">EvenNum</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let even of evenNum">
+                {{even}}
+            </li>
+        </ul>
+    </div>
+    <div class="col-md-4  mb-4">
+        <h2 class="bg-warning text-center mb-0">OddNum</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let odd of oddNum">
+                {{odd}}
+            </li>
+        </ul>
+    </div>
+    <div class="col-md-4  mb-4">
+        <h2 class="bg-warning text-center mb-0">DivisibleBy_3</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let num of divisibleBy3">
+                {{num}}
+            </li>
+        </ul>
+    </div>
+    <div class="col-md-4 mb-4">
+        <h2 class="bg-warning text-center mb-0">String Filtering</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let str of action">
+              {{str}}
+            </li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <h2 class="bg-warning text-center mb-0">Active Users</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let user of active">
+              The user {{user.name}} is active
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4">
+        <h2 class="bg-warning text-center mb-0">Price Discount Logic</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let val of values">
+                {{val}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4">
+        <h2 class="bg-warning text-center mb-0">Boolean State Handling</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let B of conversion">
+                {{B}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4">
+        <h2 class="bg-warning text-center mb-0">String Length Rule</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let n of name">
+                {{n}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4">
+        <h2 class="bg-warning text-center mb-0">Salary Filtering</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let emp of employee">
+                {{emp}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4">
+         <h2 class="bg-warning text-center mb-0">Prime Numbers</h2>
+        <ul class="list-group">
+            <li class="list-group-item" *ngFor="let prime of primeNum">
+                {{prime}}
+            </li>
+        </ul>
+    </div>
+</div>
